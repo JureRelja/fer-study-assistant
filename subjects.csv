@@ -1,0 +1,444 @@
+code,title,files,size_mb,access,sections,has_locked_sections,url
+sis,Signali i sustavi,1033,14889,public,predavanja:424;zadaci_za_vjezbu:437;laboratorij:9;ispiti:163,,https://www.fer.unizg.hr/predmet/sis
+fiz,Fizika,725,6704,login,materijali,,https://www.fer.unizg.hr/predmet/fiz
+ineu,Izvori napajanja elektroničkih uređaja,386,247,login,materijali,,https://www.fer.unizg.hr/predmet/ineu
+dos,Digitalna obradba signala,382,218,login,materijali,,https://www.fer.unizg.hr/predmet/dos
+uuui,Uvod u umjetnu inteligenciju,352,267,public,materijali,,https://www.fer.unizg.hr/predmet/uuui
+oop,Objektno orijentirano programiranje,329,569,public,predavanja:154;auditorne_vjezbe:105;laboratorijske_vjezbe:22;zadaci_za_vjezbu:13;ispiti:18;literatura:1;ostalo:16,,https://www.fer.unizg.hr/predmet/oop
+vis,Vjerojatnost i statistika,267,156,login,materijali,,https://www.fer.unizg.hr/predmet/vis
+osnele_a,Osnove elektrotehnike,235,7774,login,materijali,,https://www.fer.unizg.hr/predmet/osnele_a
+bazpod,Baze podataka,222,248,login,materijali,,https://www.fer.unizg.hr/predmet/bazpod
+puh,Programiranje u Haskellu,172,13,public,materijali,,https://www.fer.unizg.hr/predmet/puh
+finmat,Financijska matematika,167,147,login,materijali,,https://www.fer.unizg.hr/predmet/finmat
+oos,Osnove obradbe signala,161,104,login,materijali,,https://www.fer.unizg.hr/predmet/oos
+stopro,Stohastički procesi,161,63,login,materijali,,https://www.fer.unizg.hr/predmet/stopro
+ele_g,Elektroenergetika,148,1250,login,materijali,,https://www.fer.unizg.hr/predmet/ele_g
+ruazosa,Razvoj usluga i aplikacija za operacijski sustav Android,147,575,public,materijali,,https://www.fer.unizg.hr/predmet/ruazosa
+nkosl,Napredno kori&scaron;tenje operacijskog sustava Linux,145,28,public,materijali,,https://www.fer.unizg.hr/predmet/nkosl
+matan1,Matematička analiza 1,138,61,public,materijali,,https://www.fer.unizg.hr/predmet/matan1
+or,Otvoreno računarstvo,138,297,public,materijali,,https://www.fer.unizg.hr/predmet/or
+pues_a,Projektiranje ugradbenih elektroničkih sustava,137,355,login,materijali,,https://www.fer.unizg.hr/predmet/pues_a
+toioie,Tehnolo&scaron;ke osnove iskori&scaron;tavanja obnovljivih izvora energije,136,313,login,materijali,,https://www.fer.unizg.hr/predmet/toioie
+senteh,Senzorske tehnologije,135,1128,public,materijali:96;vanjska_suradnja:37;digitalna_knjiznica:2,,https://www.fer.unizg.hr/predmet/senteh
+linearna,Linearna algebra,132,88,login,materijali,,https://www.fer.unizg.hr/predmet/linearna
+srs,Sigurnost računalnih sustava,131,154,login,materijali,,https://www.fer.unizg.hr/predmet/srs
+okosl,Osnove kori&scaron;tenja operacijskog sustava Linux,111,37,public,materijali,,https://www.fer.unizg.hr/predmet/okosl
+fiz2_a,Fizika 2,109,192,login,materijali,,https://www.fer.unizg.hr/predmet/fiz2_a
+opm,Odabrana poglavlja matematike,108,23,public,materijali,,https://www.fer.unizg.hr/predmet/opm
+paiku,Poslovni aspekti informacijskih i komunikacijskih usluga,108,118,login,materijali,,https://www.fer.unizg.hr/predmet/paiku
+pes,Projektiranje elektroničkih sustava,107,298,login,materijali,,https://www.fer.unizg.hr/predmet/pes
+oipa,Osnove izrade PHP aplikacija,106,21,login,materijali,,https://www.fer.unizg.hr/predmet/oipa
+ssp,Slučajni signali i procesi,98,66,public,predavanja:46;domace_zadace:11;ispit_i_ocjenjivanje:25;laboratorij:11;materijali:5,,https://www.fer.unizg.hr/predmet/ssp
+matan2,Matematička analiza 2,95,87,login,materijali,,https://www.fer.unizg.hr/predmet/matan2
+natpro,Natjecateljsko programiranje,95,74,public,materijali,,https://www.fer.unizg.hr/predmet/natpro
+struce1,Strojno učenje 1,89,65,public,materijali,,https://www.fer.unizg.hr/predmet/struce1
+pevui,Primjena elektromagnetskih valova u inženjerstvu,88,161,public,materijali,,https://www.fer.unizg.hr/predmet/pevui
+mmui,Matematičko modeliranje u inženjerstvu,87,235,public,materijali,,https://www.fer.unizg.hr/predmet/mmui
+asp,Algoritmi i strukture podataka,86,39,login,materijali:82;materijali/grupe:4,,https://www.fer.unizg.hr/predmet/asp
+dres,Dinamika i regulacija elektroenergetskog sustava,83,149,login,materijali,,https://www.fer.unizg.hr/predmet/dres
+isie_a,Istraživački seminar iz elektroenergetike 1,83,131,login,materijali,,https://www.fer.unizg.hr/predmet/isie_a
+ele_a,Elektroenergetika,81,258,login,materijali,,https://www.fer.unizg.hr/predmet/ele_a
+stomod,Stohastičko modeliranje,81,5,login,materijali,,https://www.fer.unizg.hr/predmet/stomod
+web2,Napredni razvoj programske potpore za web,80,288,login,materijali,,https://www.fer.unizg.hr/predmet/web2
+mulsus,Multimedijski sustavi,77,168,login,predavanja:15;domace_zadace:27;laboratorij:16;ispiti:19,,https://www.fer.unizg.hr/predmet/mulsus
+autupr,Automatsko upravljanje,76,31,login,materijali,,https://www.fer.unizg.hr/predmet/autupr
+nuksig,Nuklearna sigurnost,75,194,login,materijali,,https://www.fer.unizg.hr/predmet/nuksig
+el1,Elektronika 1,74,39,login,materijali,,https://www.fer.unizg.hr/predmet/el1
+el2,Elektronika 2,74,51,login,materijali,,https://www.fer.unizg.hr/predmet/el2
+dismat1_a,Diskretna matematika 1,72,22,login,materijali,,https://www.fer.unizg.hr/predmet/dismat1_a
+racsta,Računarska statistika,72,89,login,materijali,,https://www.fer.unizg.hr/predmet/racsta
+sosa_b,Sigurnost operacijskih sustava i aplikacija,72,35,login,materijali,,https://www.fer.unizg.hr/predmet/sosa_b
+oee_a,Osnove energetske elektronike,71,68,login,materijali,,https://www.fer.unizg.hr/predmet/oee_a
+doas,Digitalna obrada i analiza slike,66,36,login,materijali,,https://www.fer.unizg.hr/predmet/doas
+msl,Multisenzorski sustavi i lokomocija,66,379,login,materijali,,https://www.fer.unizg.hr/predmet/msl
+3ma,3D modeliranje i animacija,65,281,login,materijali,,https://www.fer.unizg.hr/predmet/3ma
+elekru,Električni krugovi,63,35,public,materijali,,https://www.fer.unizg.hr/predmet/elekru
+vjekom,Vje&scaron;tine komuniciranja,63,803,public,materijali,,https://www.fer.unizg.hr/predmet/vjekom
+nbp_a,Napredne baze podataka,57,136,login,materijali,,https://www.fer.unizg.hr/predmet/nbp_a
+dalist,Daljinska istraživanja,56,106,login,materijali,,https://www.fer.unizg.hr/predmet/dalist
+nmm,Niskonaponske mreže i mikromreže,53,500,login,materijali,,https://www.fer.unizg.hr/predmet/nmm
+obrinf,Obrada informacija,53,135,login,materijali,,https://www.fer.unizg.hr/predmet/obrinf
+dfpt,Dinamika fluida i prijenos topline,52,135,login,materijali,,https://www.fer.unizg.hr/predmet/dfpt
+elesus2,Elektroenergetski sustavi 2,52,58,login,materijali,,https://www.fer.unizg.hr/predmet/elesus2
+osnaut_a,Osnove automatizacije,52,371,login,materijali,,https://www.fer.unizg.hr/predmet/osnaut_a
+bridz,Uvod u bridž,50,16,login,materijali,,https://www.fer.unizg.hr/predmet/bridz
+gbp,Geoprostorne baze podataka,50,134,login,materijali:32;materijali/grupa1-9:18,,https://www.fer.unizg.hr/predmet/gbp
+ois,Osnove informacijske sigurnosti,50,74,login,materijali,,https://www.fer.unizg.hr/predmet/ois
+ues_a,Upravljanje električnim strojevima,50,94,login,materijali,,https://www.fer.unizg.hr/predmet/ues_a
+bmsis,Biomedicinski signali i sustavi,49,157,public,materijali,,https://www.fer.unizg.hr/predmet/bmsis
+fizmat,Fizika materijala,49,41,login,materijali,,https://www.fer.unizg.hr/predmet/fizmat
+sah,&Scaron;ah,49,91,login,materijali,,https://www.fer.unizg.hr/predmet/sah
+szsgvpzipri,Seminar za stjecanje generičkih vje&scaron;tina - Pretraživanje znanstvenih informacija i publiciranje rezultata istraživanja,49,248,login,materijali,,https://www.fer.unizg.hr/predmet/szsgvpzipri
+amos_b,Analogna i mje&scaron;ovita obrada signala,48,208,login,materijali,,https://www.fer.unizg.hr/predmet/amos_b
+pomrob,Pomorska robotika,47,169,login,materijali,,https://www.fer.unizg.hr/predmet/pomrob
+spaur,"Senzori, percepcija i aktuacija u robotici",46,77,login,materijali,,https://www.fer.unizg.hr/predmet/spaur
+apr,Analiza i projektiranje računalom,45,18,public,aud:36;lab:9,,https://www.fer.unizg.hr/predmet/apr
+elesus,Elektronički sustavi,45,82,login,materijali,,https://www.fer.unizg.hr/predmet/elesus
+mue,Mjerenja u elektrotehnici,45,84,login,materijali,,https://www.fer.unizg.hr/predmet/mue
+polteh,Poluvodička tehnologija,45,65,login,materijali,,https://www.fer.unizg.hr/predmet/polteh
+sias,Sinkroni i asinkroni strojevi,45,91,login,materijali,,https://www.fer.unizg.hr/predmet/sias
+teoest,Teorija estimacije,45,21,login,materijali,,https://www.fer.unizg.hr/predmet/teoest
+uprriz_a,Upravljanje rizikom,45,72,login,materijali,,https://www.fer.unizg.hr/predmet/uprriz_a
+mli,Matematička logika i izračunljivost,44,2862,login,materijali,,https://www.fer.unizg.hr/predmet/mli
+mnee,Mikro i nano elektronički elementi,44,47,login,materijali,,https://www.fer.unizg.hr/predmet/mnee
+oues,Osnove upravljanja električnim strojevima,44,96,public,materijali,,https://www.fer.unizg.hr/predmet/oues
+pee,Proizvodnja električne energije,44,147,login,materijali,,https://www.fer.unizg.hr/predmet/pee
+eep,Elektronički energetski pretvarači,43,196,login,materijali,,https://www.fer.unizg.hr/predmet/eep
+mui_a,Menadžment u inženjerstvu,43,39,public,materijali:1;grupa_p5p6:31;predmet/grupa_34:11,,https://www.fer.unizg.hr/predmet/mui_a
+oehv_a,Osnove električnih i hibridnih vozila,43,104,login,materijali,,https://www.fer.unizg.hr/predmet/oehv_a
+sap,Statistička analiza podataka,43,32,public,materijali,,https://www.fer.unizg.hr/predmet/sap
+nsu_c,Nelinearni sustavi upravljanja,42,30,public,materijali,,https://www.fer.unizg.hr/predmet/nsu_c
+oer,Optimiranje evolucijskim računanjem,42,24,login,materijali,,https://www.fer.unizg.hr/predmet/oer
+peu,Projektiranje elektromedicinskih uređaja,42,89,login,materijali,,https://www.fer.unizg.hr/predmet/peu
+srm,Sigurnost računalnih mreža,42,62,login,materijali,,https://www.fer.unizg.hr/predmet/srm
+aes,Analiza elektroenergetskog sustava,41,50,login,materijali,,https://www.fer.unizg.hr/predmet/aes
+osnmik,Osnove mikroelektronike,39,51,login,materijali,,https://www.fer.unizg.hr/predmet/osnmik
+zes,Za&scaron;tita elektroenergetskog sustava,39,148,login,materijali,,https://www.fer.unizg.hr/predmet/zes
+fds,Forenzika digitalnih sadržaja,38,53,public,materijali,,https://www.fer.unizg.hr/predmet/fds
+map_a,Multivarijatna analiza podataka,38,20,login,materijali,,https://www.fer.unizg.hr/predmet/map_a
+komsus,Komunikacijski sustavi,37,43,login,materijali,,https://www.fer.unizg.hr/predmet/komsus
+pest_a,Projektiranje električnih strojeva i transformatora,37,66,login,materijali,,https://www.fer.unizg.hr/predmet/pest_a
+ppj,Prevođenje programskih jezika,37,3,login,materijali,,https://www.fer.unizg.hr/predmet/ppj
+eue,Ekonomija u energetici,36,352,login,materijali,,https://www.fer.unizg.hr/predmet/eue
+mnes,Mjerenja i nadzor elektroenergetskog sustava,36,54,public,materijali,,https://www.fer.unizg.hr/predmet/mnes
+web1,Razvoj programske potpore za web,36,136,login,materijali,,https://www.fer.unizg.hr/predmet/web1
+ais,Analogni integrirani sklopovi,35,41,login,materijali,,https://www.fer.unizg.hr/predmet/ais
+rmes,Računalno modeliranje električnih strojeva,35,75,login,materijali,,https://www.fer.unizg.hr/predmet/rmes
+tehumr,Tehnologije umrežavanja,35,116,login,materijali,,https://www.fer.unizg.hr/predmet/tehumr
+epe,Elektromehaničke pretvorbe energije,34,807,login,materijali,,https://www.fer.unizg.hr/predmet/epe
+osog,Osnove snimanja i obrade glazbe,34,220,login,materijali,,https://www.fer.unizg.hr/predmet/osog
+racfor,Računalna forenzika,34,432,public,materijali,,https://www.fer.unizg.hr/predmet/racfor
+avsp_a,Analiza velikih skupova podataka,33,39,login,materijali,,https://www.fer.unizg.hr/predmet/avsp_a
+euuz,Energetski učinkovito upravljanje zgradama,33,51,public,materijali,,https://www.fer.unizg.hr/predmet/euuz
+intstv,Internet stvari,32,40,login,materijali,,https://www.fer.unizg.hr/predmet/intstv
+nla,Numerička linearna algebra,32,15,login,materijali,,https://www.fer.unizg.hr/predmet/nla
+oabs,Obrada i analiza biomedicinskih signala,32,69,login,materijali,,https://www.fer.unizg.hr/predmet/oabs
+ordi_a,Osnove razvoja digitalnih igara,32,363,public,materijali,,https://www.fer.unizg.hr/predmet/ordi_a
+fizlas,Fizika lasera,31,69,login,materijali,,https://www.fer.unizg.hr/predmet/fizlas
+git,Generatori i transformatori,31,35,login,materijali,,https://www.fer.unizg.hr/predmet/git
+mpp,Mrežni promet i performanse,31,42,login,materijali,,https://www.fer.unizg.hr/predmet/mpp
+nmdos,Napredne metode digitalne obrade signala,31,15,public,predavanja:13;samostalni_rad:11;ispiti:6;materijali:1,,https://www.fer.unizg.hr/predmet/nmdos
+oees,Održavanje elemenata elektroenergetskog sustava,31,40,login,materijali,,https://www.fer.unizg.hr/predmet/oees
+opsus,Operacijski sustavi,31,13,login,materijali,,https://www.fer.unizg.hr/predmet/opsus
+rus_a,Računalno upravljanje sustavima,31,45,login,materijali,,https://www.fer.unizg.hr/predmet/rus_a
+aipz,Ambijentalna inteligencija i podržano življenje,30,63,public,materijali,,https://www.fer.unizg.hr/predmet/aipz
+aps,Automatizacija pogonskih sustava,30,90,login,materijali,,https://www.fer.unizg.hr/predmet/aps
+lokmre,Lokalne mreže,30,23,login,materijali,,https://www.fer.unizg.hr/predmet/lokmre
+opj,Obrada prirodnog jezika,30,52,login,materijali,,https://www.fer.unizg.hr/predmet/opj
+posint_a,Poslovna inteligencija,30,59,login,materijali,,https://www.fer.unizg.hr/predmet/posint_a
+rppp,Razvoj primijenjene programske potpore,30,20,login,materijali,,https://www.fer.unizg.hr/predmet/rppp
+uprzna,Upravljanje znanjem,30,62,login,materijali,,https://www.fer.unizg.hr/predmet/uprzna
+app,Automatizacija postrojenja i procesa,29,14,public,materijali,,https://www.fer.unizg.hr/predmet/app
+aud,Audiotehnika,29,110,login,materijali,,https://www.fer.unizg.hr/predmet/aud
+dismat2_a,Diskretna matematika 2,29,26,login,materijali,,https://www.fer.unizg.hr/predmet/dismat2_a
+krs,Kratkodometni radijski sustavi,29,18,login,materijali,,https://www.fer.unizg.hr/predmet/krs
+mudv,Modeliranje i upravljanje dinamikom vozila,29,36,login,materijali,,https://www.fer.unizg.hr/predmet/mudv
+nasp,Napredni algoritmi i strukture podataka,29,23,login,materijali,,https://www.fer.unizg.hr/predmet/nasp
+rmumf,Računalne metode u modernoj fizici,29,794,login,materijali,,https://www.fer.unizg.hr/predmet/rmumf
+bio1,Bioinformatika 1,28,945,login,materijali,,https://www.fer.unizg.hr/predmet/bio1
+dsmtsu,"Dinamički sustavi, matematički temelji stabilnosti i upravljanja",28,10,public,materijali,,https://www.fer.unizg.hr/predmet/dsmtsu
+eleins,Elektronička instrumentacija,28,50,login,materijali,,https://www.fer.unizg.hr/predmet/eleins
+ijmupnt,Istraživanje javnog mnijenja u prihvatu novih tehnologija,28,16,login,materijali,,https://www.fer.unizg.hr/predmet/ijmupnt
+nummat,Numerička matematika,28,31,login,materijali,,https://www.fer.unizg.hr/predmet/nummat
+opeist_d,Operacijska istraživanja,28,13,login,materijali,,https://www.fer.unizg.hr/predmet/opeist_d
+tum,Tehnologija u medicini,28,72,login,materijali,,https://www.fer.unizg.hr/predmet/tum
+umrigr,Umrežene igre,28,257,login,materijali,,https://www.fer.unizg.hr/predmet/umrigr
+aais,Analogni i analogno-digitalni integrirani sklopovi,27,34,login,materijali,,https://www.fer.unizg.hr/predmet/aais
+antsus,Antenski sustavi,27,58,login,materijali,,https://www.fer.unizg.hr/predmet/antsus
+bioins_a,Biomedicinska instrumentacija,27,35,login,materijali,,https://www.fer.unizg.hr/predmet/bioins_a
+dsu,Digitalni sustavi upravljanja,27,25,login,materijali,,https://www.fer.unizg.hr/predmet/dsu
+elepog,Elektromotorni pogoni,27,103,login,materijali,,https://www.fer.unizg.hr/predmet/elepog
+elepol,Elektromagnetska polja,27,27,login,materijali,,https://www.fer.unizg.hr/predmet/elepol
+euup,Energetska učinkovitost i upravljanje potro&scaron;njom,27,41,login,materijali,,https://www.fer.unizg.hr/predmet/euup
+ofp,Osnove fizike plazme,27,24,login,materijali,,https://www.fer.unizg.hr/predmet/ofp
+ovo,Osnove virtualnih okruženja,27,573,login,materijali,,https://www.fer.unizg.hr/predmet/ovo
+teoinf,Teorija informacije,27,88,login,materijali,,https://www.fer.unizg.hr/predmet/teoinf
+matan3,Matematička analiza 3,26,15,login,materijali,,https://www.fer.unizg.hr/predmet/matan3
+uunm,Uvod u napredne mreže,26,85,login,materijali,,https://www.fer.unizg.hr/predmet/uunm
+bis,Biomedicinska instrumentacija i senzori,25,54,login,materijali,,https://www.fer.unizg.hr/predmet/bis
+sbs,Sigurnost bežičnih sustava,25,61,login,materijali,,https://www.fer.unizg.hr/predmet/sbs
+drumre,Dru&scaron;tvene mreže,24,43,login,materijali,,https://www.fer.unizg.hr/predmet/drumre
+ond,Osnovna načela dizajna,24,314,login,materijali,,https://www.fer.unizg.hr/predmet/ond
+pjg,Programski jezik Go,24,20,public,materijali,,https://www.fer.unizg.hr/predmet/pjg
+rasm,Računalna analiza slika mozga,24,120,login,materijali,,https://www.fer.unizg.hr/predmet/rasm
+revenge,Reverzno inženjerstvo i analiza zloćudnog programa,24,82,login,materijali,,https://www.fer.unizg.hr/predmet/revenge
+sigweb,Sigurnost web-aplikacija,24,33,public,materijali,,https://www.fer.unizg.hr/predmet/sigweb
+tvnek,Tehnika visokog napona i elektromagnetska kompatibilnost,24,85,public,materijali,,https://www.fer.unizg.hr/predmet/tvnek
+virokr,Virtualna okruženja,24,891,login,materijali,,https://www.fer.unizg.hr/predmet/virokr
+ekes_a,Elektromagnetska kompatibilnost elektroničkih sklopova,23,71,login,materijali,,https://www.fer.unizg.hr/predmet/ekes_a
+kommre_a,Komunikacijske mreže,23,166,login,materijali,,https://www.fer.unizg.hr/predmet/kommre_a
+oipe,Obnovljivi izvori i pohrana energije,23,70,login,materijali,,https://www.fer.unizg.hr/predmet/oipe
+amr,Autonomni mobilni roboti,22,32,login,materijali,,https://www.fer.unizg.hr/predmet/amr
+konsus,Konkurentni sustavi,22,13,login,materijali,,https://www.fer.unizg.hr/predmet/konsus
+kpzunm,Komunikacijski protokoli i za&scaron;tita u naprednim mrežama,22,191,login,materijali,,https://www.fer.unizg.hr/predmet/kpzunm
+ppks,Programska potpora komunikacijskim sustavima,22,72,public,materijali,,https://www.fer.unizg.hr/predmet/ppks
+rprzii,Razvoj programskih rje&scaron;enja za industrijske IoT-sustave,22,888,login,materijali,,https://www.fer.unizg.hr/predmet/rprzii
+uprino,Upravljanje inovacijama,22,44,login,materijali,,https://www.fer.unizg.hr/predmet/uprino
+upvp,Upravljanje projektima i vođenje projekata,22,35,login,materijali,,https://www.fer.unizg.hr/predmet/upvp
+ar1r,Arhitektura računala 1R,21,10,login,materijali,,https://www.fer.unizg.hr/predmet/ar1r
+asub,Analiza slika u biomedicini,21,13,public,materijali:16;ispiti:5,,https://www.fer.unizg.hr/predmet/asub
+ekuks,Elektromagnetska kompatibilnost u komunikacijskim sustavima,21,20,login,materijali,,https://www.fer.unizg.hr/predmet/ekuks
+muks,Mjerenja u komunikacijskim sustavima,21,36,login,materijali,,https://www.fer.unizg.hr/predmet/muks
+nukinz_a,Nuklearno inženjerstvo,21,62,login,materijali,,https://www.fer.unizg.hr/predmet/nukinz_a
+parpro,Paralelno programiranje,21,33,public,materijali,,https://www.fer.unizg.hr/predmet/parpro
+utr,Uvod u teoriju računarstva,21,4,login,materijali,,https://www.fer.unizg.hr/predmet/utr
+uupssmsnris,Uvod u projektiranje sustava s mje&scaron;ovitim signalom na razini integriranih sklopova,21,16,login,materijali,,https://www.fer.unizg.hr/predmet/uupssmsnris
+ehv_a,Električna i hibridna vozila,20,32,login,materijali,,https://www.fer.unizg.hr/predmet/ehv_a
+isirz,Istraživački seminar iz računarske znanosti 1,20,19,public,plan:20,,https://www.fer.unizg.hr/predmet/isirz
+oip,Organizacija i projekti,20,27,login,materijali,,https://www.fer.unizg.hr/predmet/oip
+oppzurs,Oblikovanje programske potpore za ugradbene računalne sustave,20,129,public,laboratorijske_vjezbe:7;materijali:13,,https://www.fer.unizg.hr/predmet/oppzurs
+umrsen,Umreženi senzori,20,53,login,materijali,,https://www.fer.unizg.hr/predmet/umrsen
+indpos_b,Industrijska postrojenja,19,115,login,materijali,,https://www.fer.unizg.hr/predmet/indpos_b
+isu_a,Inteligentni sustavi upravljanja,19,9,login,materijali,,https://www.fer.unizg.hr/predmet/isu_a
+kik,Kriptografija i kriptoanaliza,19,7,login,materijali,,https://www.fer.unizg.hr/predmet/kik
+mjeteh,Mjerna tehnika,19,33,login,materijali,,https://www.fer.unizg.hr/predmet/mjeteh
+oorukp,"Okoli&scaron;, održivi razvoj i ublažavanje klimatskih promjena",19,77,login,materijali,,https://www.fer.unizg.hr/predmet/oorukp
+osp,Osnove statističkog programiranja,19,6,login,materijali,,https://www.fer.unizg.hr/predmet/osp
+paiszop,Pravni aspekti informacijske sigurnosti i za&scaron;tita osobnih podataka,19,13,login,materijali,,https://www.fer.unizg.hr/predmet/paiszop
+sigkom,Sigurnost komunikacija,19,17,login,materijali,,https://www.fer.unizg.hr/predmet/sigkom
+teheuc,Tehnologije e-učenja,19,25,public,materijali,,https://www.fer.unizg.hr/predmet/teheuc
+tpiuo,Tehnologije podatkovnog inženjerstva u oblaku,19,42,login,materijali,,https://www.fer.unizg.hr/predmet/tpiuo
+ardpspm,Agilni razvoj digitalnih platformi s pomoću mikroservisa,18,13,public,materijali,,https://www.fer.unizg.hr/predmet/ardpspm
+ele_h,Elektromehanika,18,18,login,materijali,,https://www.fer.unizg.hr/predmet/ele_h
+mues,Mikroprocesorsko upravljanje električnim strojevima,18,27,login,materijali,,https://www.fer.unizg.hr/predmet/mues
+osks,Optičke svjetlovodne komunikacije i senzori,18,72,login,materijali,,https://www.fer.unizg.hr/predmet/osks
+rgkk_b,Raspodijeljene glavne knjige i kriptovalute,18,19,login,materijali,,https://www.fer.unizg.hr/predmet/rgkk_b
+tomi,Teorija odlučivanja i modeliranje igara,18,9,login,materijali,,https://www.fer.unizg.hr/predmet/tomi
+anafin,Analitika financija,17,16,login,materijali,,https://www.fer.unizg.hr/predmet/anafin
+dis_f,Digitalni integrirani sklopovi,17,25,login,materijali,,https://www.fer.unizg.hr/predmet/dis_f
+nes,Napredni elektronički sustavi,17,20,login,materijali,,https://www.fer.unizg.hr/predmet/nes
+onf,Osnove nuklearne fizike,17,50,login,materijali,,https://www.fer.unizg.hr/predmet/onf
+ppes_a,Planiranje i pogon elektroenergetskog sustava,17,12,login,materijali,,https://www.fer.unizg.hr/predmet/ppes_a
+uues,Upravljanje u elektromehaničkim sustavima,17,28,login,materijali,,https://www.fer.unizg.hr/predmet/uues
+vodjpro,Vođenje projekata,17,26,login,materijali,,https://www.fer.unizg.hr/predmet/vodjpro
+gns,Globalni navigacijski sustavi,16,31,login,materijali,,https://www.fer.unizg.hr/predmet/gns
+iut,Inovacije i upravljanje tehnologijom,16,21,login,materijali,,https://www.fer.unizg.hr/predmet/iut
+naes,Napredne analize elektroenergetskog sustava,16,6,login,materijali,,https://www.fer.unizg.hr/predmet/naes
+osnmeh,Osnove mehatronike,16,74,login,materijali,,https://www.fer.unizg.hr/predmet/osnmeh
+ruazosi,Razvoj usluga i aplikacija za operacijski sustav iOS,16,12,login,materijali,,https://www.fer.unizg.hr/predmet/ruazosi
+sppbp,Sigurnost programske podr&scaron;ke i baza podataka,16,16,login,materijali,,https://www.fer.unizg.hr/predmet/sppbp
+ssdd,Sustavi s diskretnim događajima,16,9,login,materijali,,https://www.fer.unizg.hr/predmet/ssdd
+tuum,Tehnike upravljanja u mehatronici,16,45,login,materijali,,https://www.fer.unizg.hr/predmet/tuum
+use,Upravljanje spremnicima energije,16,25,login,materijali,,https://www.fer.unizg.hr/predmet/use
+ussppuo,"Umreženi senzori, senzorski podaci i primjena u osiguranju",16,40,login,materijali,,https://www.fer.unizg.hr/predmet/ussppuo
+vissus_a,Vi&scaron;erobotski sustavi,16,948,login,materijali,,https://www.fer.unizg.hr/predmet/vissus_a
+ans,Analiza neurofiziolo&scaron;kih signala,15,43,login,materijali,,https://www.fer.unizg.hr/predmet/ans
+eds,Elektroenergetski distribucijski sustavi,15,9,login,materijali,,https://www.fer.unizg.hr/predmet/eds
+ekssus_a,Ekspertni sustavi,15,30,login,materijali,,https://www.fer.unizg.hr/predmet/ekssus_a
+gojpeu,Gospodarske i okoli&scaron;ne javne politike Europske unije,15,21,login,materijali,,https://www.fer.unizg.hr/predmet/gojpeu
+ppsp,Projektiranje programabilnih SoC platformi,15,14,login,materijali,,https://www.fer.unizg.hr/predmet/ppsp
+uumbg,Uvod u molekularnu biologiju i genetiku,15,91,login,materijali,,https://www.fer.unizg.hr/predmet/uumbg
+aud_g,Audiosustavi,14,45,login,materijali,,https://www.fer.unizg.hr/predmet/aud_g
+edr,Energija i dru&scaron;tveno-gospodarski razvoj,14,26,login,materijali,,https://www.fer.unizg.hr/predmet/edr
+ele1,Elektroakustika 1,14,46,login,materijali,,https://www.fer.unizg.hr/predmet/ele1
+elepos,Elektroničko poslovanje,14,24,login,materijali,,https://www.fer.unizg.hr/predmet/elepos
+ides_a,Ispitivanje i dijagnostika električnih strojeva,14,15,login,materijali,,https://www.fer.unizg.hr/predmet/ides_a
+posras,Postupci raspoređivanja,14,15,login,materijali,,https://www.fer.unizg.hr/predmet/posras
+tem,Tehnologija elektrotehničkih materijala,14,81,login,materijali,,https://www.fer.unizg.hr/predmet/tem
+uep_c,Upravljanje energetskim pretvaračima,14,60,login,materijali,,https://www.fer.unizg.hr/predmet/uep_c
+zsis,Za&scaron;tita i sigurnost informacijskih sustava,14,16,login,materijali,,https://www.fer.unizg.hr/predmet/zsis
+aktmat,Aktuarska matematika,13,4,login,materijali,,https://www.fer.unizg.hr/predmet/aktmat
+inzeko2,Inženjerska ekonomika 2,13,98,login,materijali,,https://www.fer.unizg.hr/predmet/inzeko2
+mazup,Metode i alati za upravljanje projektima,13,23,login,materijali,,https://www.fer.unizg.hr/predmet/mazup
+msds,Modeliranje i simuliranje dinamičkih sustava,13,30,public,materijali,,https://www.fer.unizg.hr/predmet/msds
+prezas,Prenaponska za&scaron;tita,13,35,login,materijali,,https://www.fer.unizg.hr/predmet/prezas
+prup,Produkcijski razvoj u Pythonu,13,8,login,materijali,,https://www.fer.unizg.hr/predmet/prup
+stubi,Senzorske tehnologije u biomedicinskom inženjerstvu,13,14,login,materijali,,https://www.fer.unizg.hr/predmet/stubi
+uka,Upravljanje kakvoćom,13,36,login,materijali,,https://www.fer.unizg.hr/predmet/uka
+viskom,Vi&scaron;emedijske komunikacije,13,12,public,materijali,,https://www.fer.unizg.hr/predmet/viskom
+vme,Visokofrekvencijska i mikrovalna elektronika,13,7,login,materijali,,https://www.fer.unizg.hr/predmet/vme
+inzdok,Inženjersko dokumentiranje,12,51,login,materijali,,https://www.fer.unizg.hr/predmet/inzdok
+mmtnp,Matematičko modeliranje temeljeno na podacima,12,5,login,materijali,,https://www.fer.unizg.hr/predmet/mmtnp
+nvuks,Natjecateljske vje&scaron;tine u kibernetičkoj sigurnosti,12,42,login,materijali,,https://www.fer.unizg.hr/predmet/nvuks
+proriz,Procjena rizika,12,23,public,materijali,,https://www.fer.unizg.hr/predmet/proriz
+prs_a,Projektiranje robotiziranih sustava,12,4,login,materijali,,https://www.fer.unizg.hr/predmet/prs_a
+tnl,Tehnička normizacija i legislativa,12,37,login,materijali,,https://www.fer.unizg.hr/predmet/tnl
+vptr,Vjerojatnosna procjena tehnolo&scaron;kog rizika,12,12,login,materijali,,https://www.fer.unizg.hr/predmet/vptr
+ar1e,Arhitektura računala 1E,11,191,public,ssparcss:11,yes,https://www.fer.unizg.hr/predmet/ar1e
+avm,Analiza visokonaponskih mreža,11,9,login,materijali,,https://www.fer.unizg.hr/predmet/avm
+bio2,Bioinformatika 2,11,13,login,materijali,,https://www.fer.unizg.hr/predmet/bio2
+bioinf_a,Biomedicinska informatika,11,7,login,materijali,,https://www.fer.unizg.hr/predmet/bioinf_a
+konpro,Konkurentno programiranje,11,9,public,materijali,,https://www.fer.unizg.hr/predmet/konpro
+preupr,Prediktivno upravljanje,11,31,login,materijali,,https://www.fer.unizg.hr/predmet/preupr
+proage,Programski agenti,11,17,login,materijali,,https://www.fer.unizg.hr/predmet/proage
+skrjez,Skriptni jezici,11,4,login,materijali,,https://www.fer.unizg.hr/predmet/skrjez
+sverac_a,Sveprisutno računarstvo,11,32,login,materijali,,https://www.fer.unizg.hr/predmet/sverac_a
+trv,Trodimenzionalni računalni vid,11,68,login,materijali,,https://www.fer.unizg.hr/predmet/trv
+usr,Upravljanje sigurnosnim rizicima,11,5,login,materijali,,https://www.fer.unizg.hr/predmet/usr
+usu,Umreženi sustavi upravljanja,11,25,login,materijali,,https://www.fer.unizg.hr/predmet/usu
+uuzop,Uvod u znanost o podacima,11,10,login,predavanja:6;auditorne:3;projekt:2,,https://www.fer.unizg.hr/predmet/uuzop
+aud_h,Audioprogramiranje,10,74,login,materijali,,https://www.fer.unizg.hr/predmet/aud_h
+dubuce2,Duboko učenje 2,10,7,login,materijali,,https://www.fer.unizg.hr/predmet/dubuce2
+iep,Izrada elektroničkih prototipa,10,6,login,materijali,,https://www.fer.unizg.hr/predmet/iep
+mpou,Modelsko prediktivno i optimalno upravljanje,10,56,login,materijali,,https://www.fer.unizg.hr/predmet/mpou
+rovp,Raspodijeljena obrada velikih podataka,10,369,login,materijali,,https://www.fer.unizg.hr/predmet/rovp
+see,Sustavi energetske elektronike,10,40,login,materijali,,https://www.fer.unizg.hr/predmet/see
+skt,Satelitske komunikacijske tehnologije,10,90,login,materijali,,https://www.fer.unizg.hr/predmet/skt
+srs_a,Sigurnost računalnih sustava,10,41,login,materijali,,https://www.fer.unizg.hr/predmet/srs_a
+uizi,Umjetna inteligencija za digitalno stvaranje i interakciju,10,50,login,materijali,,https://www.fer.unizg.hr/predmet/uizi
+uvu,Umrežene vi&scaron;emedijske usluge,10,11,login,materijali,,https://www.fer.unizg.hr/predmet/uvu
+aarsvp,Arhitekture i aplikacije računalnih sustava visokih performanci,9,21,login,materijali,,https://www.fer.unizg.hr/predmet/aarsvp
+dog,Digitalna obrada govora,9,3,login,materijali,,https://www.fer.unizg.hr/predmet/dog
+elemje_c,Elektrotehnička mjerenja,9,6,login,materijali,,https://www.fer.unizg.hr/predmet/elemje_c
+kommre2,Komunikacijske mreže 2,9,10,public,materijali,,https://www.fer.unizg.hr/predmet/kommre2
+mzpsv,Modeli za predstavljanje slike i videa,9,18,login,materijali,,https://www.fer.unizg.hr/predmet/mzpsv
+nos,Napredni operacijski sustavi,9,5,login,materijali,,https://www.fer.unizg.hr/predmet/nos
+opdos,Odabrana poglavlja digitalne obrade slike,9,9,public,predavanja:9,,https://www.fer.unizg.hr/predmet/opdos
+pkm_a,Primijenjena kvantna mehanika,9,26,login,materijali,,https://www.fer.unizg.hr/predmet/pkm_a
+rassus,Raspodijeljeni sustavi,9,62,login,materijali,,https://www.fer.unizg.hr/predmet/rassus
+upp,Upravljanje portfeljem i programom,9,24,login,materijali,,https://www.fer.unizg.hr/predmet/upp
+uprtrz,Upravljanje trži&scaron;tem,9,21,login,materijali,,https://www.fer.unizg.hr/predmet/uprtrz
+komalg,Kombinatorički algoritmi,8,1,login,materijali,,https://www.fer.unizg.hr/predmet/komalg
+kommre,Kompleksne mreže,8,16,login,materijali,,https://www.fer.unizg.hr/predmet/kommre
+mobint_a,Mobilni Internet,8,28,login,predavanja:8,,https://www.fer.unizg.hr/predmet/mobint_a
+pees,Praktikum elektroničkih elemenata i sklopova,8,8,login,materijali,,https://www.fer.unizg.hr/predmet/pees
+pik,Paralelizam i konkurentnost,8,8,login,materijali,,https://www.fer.unizg.hr/predmet/pik
+pks,Praktikum komunikacijskih sustava,8,5,login,materijali,,https://www.fer.unizg.hr/predmet/pks
+prarob,Praktikum robotike,8,17,login,materijali,,https://www.fer.unizg.hr/predmet/prarob
+racfor_a,Računalna forenzika,8,5,login,materijali,,https://www.fer.unizg.hr/predmet/racfor_a
+szdms,Sustavi za dobivanje medicinskih slika,8,12,login,materijali,,https://www.fer.unizg.hr/predmet/szdms
+audel,Audio elektronika,7,13,login,materijali,,https://www.fer.unizg.hr/predmet/audel
+elesus1,Elektroenergetski sustavi 1,7,22,login,materijali,,https://www.fer.unizg.hr/predmet/elesus1
+kvarac,Kvantna računala,7,0,login,materijali,,https://www.fer.unizg.hr/predmet/kvarac
+mfpue_a,Moderna fizika i primjene u elektrotehnici,7,32,login,materijali,,https://www.fer.unizg.hr/predmet/mfpue_a
+natm,Telekomunikacijske mreže nove generacije,7,13,login,materijali,,https://www.fer.unizg.hr/predmet/natm
+okm,Optičke komunikacijske mreže,7,15,login,materijali,,https://www.fer.unizg.hr/predmet/okm
+opirs,Odabrana poglavlja iz raspodijeljenih sustava,7,7,login,materijali,,https://www.fer.unizg.hr/predmet/opirs
+osnrob,Osnove robotike,7,19,login,materijali,,https://www.fer.unizg.hr/predmet/osnrob
+pbs,Planiranje bežičnih sustava,7,26,login,materijali,,https://www.fer.unizg.hr/predmet/pbs
+ppr,Projektiranje podržano računalom,7,3,login,materijali,,https://www.fer.unizg.hr/predmet/ppr
+spsu,Sigurnost i privatnost strojnog učenja,7,24,login,materijali,,https://www.fer.unizg.hr/predmet/spsu
+szu_a,Sklopni i za&scaron;titni uređaji,7,18,login,materijali,,https://www.fer.unizg.hr/predmet/szu_a
+tep_c,Tehnologije elektroničkog poslovanja,7,19,login,materijali,,https://www.fer.unizg.hr/predmet/tep_c
+uesno,Utjecaj elektroenergetskog sustava na okoli&scaron;,7,29,login,materijali,,https://www.fer.unizg.hr/predmet/uesno
+aud_f,Audioprodukcija,6,97,login,materijali,,https://www.fer.unizg.hr/predmet/aud_f
+auo,Analitika u osiguranju,6,26,login,materijali,,https://www.fer.unizg.hr/predmet/auo
+bkm,Brze komunikacijske mreže,6,5,login,materijali,,https://www.fer.unizg.hr/predmet/bkm
+dsp,Diskretni stohastički procesi,6,4,login,materijali,,https://www.fer.unizg.hr/predmet/dsp
+esa,Elementi sustava automatizacije,6,7,login,materijali,,https://www.fer.unizg.hr/predmet/esa
+intcov,Interakcija čovjek-robot,6,48,login,materijali,,https://www.fer.unizg.hr/predmet/intcov
+jpm,Javna pokretna mreža,6,7,login,materijali,,https://www.fer.unizg.hr/predmet/jpm
+kompro,Komunikacijski protokoli,6,10,login,materijali,,https://www.fer.unizg.hr/predmet/kompro
+ofesig,Ofenzivna sigurnost,6,3,login,materijali,,https://www.fer.unizg.hr/predmet/ofesig
+otitpwww,Odabrane teme iz tehnologija i primjena World Wide Weba,6,13,login,materijali,,https://www.fer.unizg.hr/predmet/otitpwww
+pms_a,Projektiranje mehatroničkih sustava,6,77,login,materijali,,https://www.fer.unizg.hr/predmet/pms_a
+prikri,Primijenjena kriptografija,6,9,login,materijali,,https://www.fer.unizg.hr/predmet/prikri
+pum,Prenaponi u mrežama,6,26,login,materijali,,https://www.fer.unizg.hr/predmet/pum
+rpo,Računalom podržano obrazovanje,6,52,login,materijali,,https://www.fer.unizg.hr/predmet/rpo
+rue,Regulacija u energetici,6,14,login,materijali,,https://www.fer.unizg.hr/predmet/rue
+smzdop,Statističke metode za dubinsku obradu podataka,6,9,login,materijali,,https://www.fer.unizg.hr/predmet/smzdop
+spcsrum,Sigurnost podataka i certifikacija softverskih rje&scaron;enja u medicini,6,7,login,materijali,,https://www.fer.unizg.hr/predmet/spcsrum
+uoie,Upravljanje obnovljivim izvorima energije,6,18,public,materijali,,https://www.fer.unizg.hr/predmet/uoie
+uprpod,Upravljanje podacima,6,3,login,materijali,,https://www.fer.unizg.hr/predmet/uprpod
+vizpod,Vizualizacija podataka,6,46,login,materijali,,https://www.fer.unizg.hr/predmet/vizpod
+zrarob,Zračna robotika,6,13,login,materijali,,https://www.fer.unizg.hr/predmet/zrarob
+apuw,"Arhitektura, protokoli i usluge weba",5,6,login,materijali,,https://www.fer.unizg.hr/predmet/apuw
+dvdlksvu,Dizajn i verifikacija digitalne logike kori&scaron;tenjem System Veriloga i UVM-a,5,3,login,materijali,,https://www.fer.unizg.hr/predmet/dvdlksvu
+irg,Interaktivna računalna grafika,5,1,login,materijali,,https://www.fer.unizg.hr/predmet/irg
+ksudv,Kvaliteta slike u digitalnim videokomunikacijama,5,18,login,materijali,,https://www.fer.unizg.hr/predmet/ksudv
+lokrob,Lokomocija robota,5,10,login,materijali,,https://www.fer.unizg.hr/predmet/lokrob
+nmnee,Napredni mikro i nano elektronički elementi,5,19,login,materijali,,https://www.fer.unizg.hr/predmet/nmnee
+ozsu,Optimizacija za strojno učenje,5,48,login,materijalilecture_examples:5,yes,https://www.fer.unizg.hr/predmet/ozsu
+pazet,Programski agenti za elektroničko trži&scaron;te,5,8,login,materijali,,https://www.fer.unizg.hr/predmet/pazet
+poduce,Podržano učenje,5,9,login,materijali,,https://www.fer.unizg.hr/predmet/poduce
+pte,Primijenjene tehnike estimacije,5,13,login,materijali,,https://www.fer.unizg.hr/predmet/pte
+relzas,Relejna za&scaron;tita,5,9,login,materijali,,https://www.fer.unizg.hr/predmet/relzas
+ssau,Sinteza sustava automatskog upravljanja,5,6,login,materijali,,https://www.fer.unizg.hr/predmet/ssau
+tehpod_a,Tehnolo&scaron;ko poduzetni&scaron;tvo,5,6,login,materijali:4;seminar:1,,https://www.fer.unizg.hr/predmet/tehpod_a
+tra,Transformatori,5,12,login,materijali,,https://www.fer.unizg.hr/predmet/tra
+ent_a,Etika i nove tehnologije,4,27,login,materijali,,https://www.fer.unizg.hr/predmet/ent_a
+ies,Inovativni elektromagnetski sustavi,4,32,login,materijali,,https://www.fer.unizg.hr/predmet/ies
+immuvt,Ispitne i mjerne metode u visokonaponskoj tehnici,4,13,login,materijali,,https://www.fer.unizg.hr/predmet/immuvt
+inzeko1,Inženjerska ekonomika 1,4,85,login,materijali,,https://www.fer.unizg.hr/predmet/inzeko1
+opkf,Odabrana poglavlja kvantne fizike,4,1,login,materijali,,https://www.fer.unizg.hr/predmet/opkf
+rgkk_c,Raspodijeljene glavne knjige i kriptovalute,4,13,login,materijali,,https://www.fer.unizg.hr/predmet/rgkk_c
+suep,Sustavi upravljanja elektromotornim pogonima,4,2,login,materijali,,https://www.fer.unizg.hr/predmet/suep
+teosig,Teorija signala,4,38,login,materijali,,https://www.fer.unizg.hr/predmet/teosig
+tpt,Trži&scaron;te pokretnih telekomunikacija,4,11,login,materijali,,https://www.fer.unizg.hr/predmet/tpt
+vps,Vi&scaron;eprocesorski i paralelni sustavi,4,12,public,materijali,,https://www.fer.unizg.hr/predmet/vps
+akupro_d,Akustika prostora,3,5,login,materijali,,https://www.fer.unizg.hr/predmet/akupro_d
+amep,Analiza i modeliranje energetskih politika,3,3,login,materijali,,https://www.fer.unizg.hr/predmet/amep
+apruet,Analiza primjenom računala u elektromagnetskoj teoriji,3,6,public,materijali,,https://www.fer.unizg.hr/predmet/apruet
+azurs,Algoritmi za ugrađene računalne sustave,3,1,login,materijali,,https://www.fer.unizg.hr/predmet/azurs
+eleras,Električna rasvjeta,3,8,login,materijali,,https://www.fer.unizg.hr/predmet/eleras
+iss,Interaktivni simulacijski sustavi,3,1,login,materijali,,https://www.fer.unizg.hr/predmet/iss
+koee_b,Kvaliteta opskrbe električnom energijom,3,10,login,materijali,,https://www.fer.unizg.hr/predmet/koee_b
+nvk_b,Nadzemni vodovi i kabeli,3,3,login,materijali,,https://www.fer.unizg.hr/predmet/nvk_b
+oir,Osiguranje i reosiguranje,3,2,login,materijali,,https://www.fer.unizg.hr/predmet/oir
+opdm,Odabrana poglavlja diskretne matematike,3,1,login,materijali,,https://www.fer.unizg.hr/predmet/opdm
+opioop,Odabrana područja iz organizacije obrade podataka,3,3,public,materijali,,https://www.fer.unizg.hr/predmet/opioop
+osp_a,Oblikovanje skladi&scaron;ta podataka,3,5,login,materijali,,https://www.fer.unizg.hr/predmet/osp_a
+pzuip,Protueksplozijska za&scaron;tita u industrijskim postrojenjima,3,7,login,materijali,,https://www.fer.unizg.hr/predmet/pzuip
+rsikspr,Razvoj skalabilnih informacijskih i komunikacijskih sustava proizvodne razine,3,4,public,materijali,,https://www.fer.unizg.hr/predmet/rsikspr
+sks,Satelitski komunikacijski sustavi,3,85,login,materijali,,https://www.fer.unizg.hr/predmet/sks
+szsgv,Seminar za stjecanje generičkih vje&scaron;tina - Seminar o poduzetni&scaron;tvu - Dr&amp;Co,3,24,login,materijali,,https://www.fer.unizg.hr/predmet/szsgv
+szsgvuv,Seminar za stjecanje generičkih vje&scaron;tina - Upravljanje vremenom,3,5,login,materijali,,https://www.fer.unizg.hr/predmet/szsgvuv
+utp,Upravljanje tro&scaron;kovima projekta,3,4,login,materijali,,https://www.fer.unizg.hr/predmet/utp
+vlapro,Vladanje projektima,3,13,public,materijali,,https://www.fer.unizg.hr/predmet/vlapro
+bazpod_b,Baze podataka,2,2,public,materijali:1;repozitorij:1,,https://www.fer.unizg.hr/predmet/bazpod_b
+digobr,Digitalno obrazovanje,2,14,login,materijali,,https://www.fer.unizg.hr/predmet/digobr
+duoep,Dijagnostika u održavanju elektroenergetskih postrojenja,2,7,login,materijali,,https://www.fer.unizg.hr/predmet/duoep
+elemat,Elementarna matematika,2,0,login,materijali,,https://www.fer.unizg.hr/predmet/elemat
+geosus,Geoinformacijski sustavi,2,3,login,materijali,,https://www.fer.unizg.hr/predmet/geosus
+isie,Istraživački seminar iz elektronike 1,2,2,login,materijali,,https://www.fer.unizg.hr/predmet/isie
+ooma,Odabrane optimizacijske metode i algoritmi,2,4,login,materijali,,https://www.fer.unizg.hr/predmet/ooma
+opeist_c,Operacijska istraživanja,2,31,login,materijali,,https://www.fer.unizg.hr/predmet/opeist_c
+popzna,Popularizacija znanosti,2,2,login,materijali,,https://www.fer.unizg.hr/predmet/popzna
+ris,Radiofrekvencijski integrirani sklopovi,2,3,login,materijali,,https://www.fer.unizg.hr/predmet/ris
+smpue,Suvremene metode projektiranja u elektrostrojarstvu,2,5,login,materijali,,https://www.fer.unizg.hr/predmet/smpue
+spni,Sigurnosne prijetnje na Internetu,2,1,login,materijali,,https://www.fer.unizg.hr/predmet/spni
+struce2,Strojno učenje 2,2,0,login,materijali,,https://www.fer.unizg.hr/predmet/struce2
+tzk1,Tjelesna i zdravstvena kultura 1,2,0,public,programi/vjezbe:2,,https://www.fer.unizg.hr/predmet/tzk1
+umu,Upravljanje mrežom i uslugama,2,1,login,materijali,,https://www.fer.unizg.hr/predmet/umu
+uudomp,Uvod u DJ opremu i miksanje pjesama,2,8,login,materijali,,https://www.fer.unizg.hr/predmet/uudomp
+vidteh,Videokomunikacijske tehnologije,2,94,login,materijali,,https://www.fer.unizg.hr/predmet/vidteh
+azrds,Alati za razvoj digitalnih sustava,1,0,login,o_predmetu:1,,https://www.fer.unizg.hr/predmet/azrds
+dudr,Dru&scaron;tveno umrežavanje i dru&scaron;tveno računarstvo,1,9,login,materijali,,https://www.fer.unizg.hr/predmet/dudr
+isiest,Istraživački seminar iz elektrotehničkih sustava i tehnologije 1,1,0,login,materijali,,https://www.fer.unizg.hr/predmet/isiest
+isue,Inteligentni sustavi u elektroenergetici,1,10,login,materijali,,https://www.fer.unizg.hr/predmet/isue
+mmta,Metode i modeli teorije automata,1,6,login,materijali,,https://www.fer.unizg.hr/predmet/mmta
+montee,Modeliranje odnosa na trži&scaron;tu električne energije,1,1,login,materijali,,https://www.fer.unizg.hr/predmet/montee
+mpgut,Magnetska polja i gubici u transformatoru,1,3,public,materijali,,https://www.fer.unizg.hr/predmet/mpgut
+npek,Numerički proračuni elektromagnetske kompatibilnosti,1,1,public,materijali,,https://www.fer.unizg.hr/predmet/npek
+ost,Obrambeni sustavi i tehnologije,1,0,login,materijali,,https://www.fer.unizg.hr/predmet/ost
+ppeuun,Planiranje proizvodnih postrojenja električne energije u uvjetima nesigurnosti,1,3,login,materijali,,https://www.fer.unizg.hr/predmet/ppeuun
+prep,Postupci rje&scaron;avanja elektromagnetskih problema,1,3,login,materijali,,https://www.fer.unizg.hr/predmet/prep
+ptm,Pristupne telekomunikacijske mreže,1,0,login,materijali,,https://www.fer.unizg.hr/predmet/ptm
+rsis,Revizija sigurnosti informacijskih sustava,1,7,login,materijali,,https://www.fer.unizg.hr/predmet/rsis
+scasus,SCADA sustavi,1,0,login,materijali,,https://www.fer.unizg.hr/predmet/scasus
+teomje_a,Teorija mjerenja,1,3,login,materijali,,https://www.fer.unizg.hr/predmet/teomje_a
+uas,Upravljanje autonomnim sustavima,1,2,login,materijali,,https://www.fer.unizg.hr/predmet/uas
+ads,Analiza dinamičkih scena,0,0,enrolled-only (locked for this account),,yes,https://www.fer.unizg.hr/predmet/ads
+arhrac2,Arhitektura računala 2,0,0,enrolled-only (locked for this account),,yes,https://www.fer.unizg.hr/predmet/arhrac2
+dap,Dubinska analiza podataka,0,0,enrolled-only (locked for this account),,yes,https://www.fer.unizg.hr/predmet/dap
+digkom,Digitalne komunikacije,0,0,enrolled-only (locked for this account),,yes,https://www.fer.unizg.hr/predmet/digkom
+diglog,Digitalna logika,0,0,enrolled-only (locked for this account),,yes,https://www.fer.unizg.hr/predmet/diglog
+digvid,Digitalni video,0,0,enrolled-only (locked for this account),,yes,https://www.fer.unizg.hr/predmet/digvid
+ergo,Ergonomija u računarstvu,0,0,enrolled-only (locked for this account),,yes,https://www.fer.unizg.hr/predmet/ergo
+iszug,Industrijski sustavi za upravljanje gibanjem,0,0,enrolled-only (locked for this account),,yes,https://www.fer.unizg.hr/predmet/iszug
+mms,Mikrovalne mreže i sklopovi,0,0,enrolled-only (locked for this account),,yes,https://www.fer.unizg.hr/predmet/mms
+mrepro,Mrežno programiranje,0,0,enrolled-only (locked for this account),,yes,https://www.fer.unizg.hr/predmet/mrepro
+mutp,Mjerenja u tehnolo&scaron;kim procesima,0,0,enrolled-only (locked for this account),,yes,https://www.fer.unizg.hr/predmet/mutp
+neumre,Neuronske mreže,0,0,enrolled-only (locked for this account),,yes,https://www.fer.unizg.hr/predmet/neumre
+nrmp,Norme i regulativa medicinskih proizvoda,0,0,enrolled-only (locked for this account),,yes,https://www.fer.unizg.hr/predmet/nrmp
+obs,Osnove bežičnih sustava,0,0,enrolled-only (locked for this account),,yes,https://www.fer.unizg.hr/predmet/obs
+oks,Optički komunikacijski sustavi,0,0,enrolled-only (locked for this account),,yes,https://www.fer.unizg.hr/predmet/oks
+opkp,Odabrana poglavlja komunikacijskih protokola,0,0,enrolled-only (locked for this account),,yes,https://www.fer.unizg.hr/predmet/opkp
+opt,Optoelektronika,0,0,enrolled-only (locked for this account),,yes,https://www.fer.unizg.hr/predmet/opt
+osuk,Obrada signala u komunikacijama,0,0,enrolled-only (locked for this account),,yes,https://www.fer.unizg.hr/predmet/osuk
+oup,Osnove upravljanja projektima,0,0,enrolled-only (locked for this account),,yes,https://www.fer.unizg.hr/predmet/oup
+ozusp,Otkrivanje znanja u skupovima podataka,0,0,enrolled-only (locked for this account),,yes,https://www.fer.unizg.hr/predmet/ozusp
+piti,Pretraživanje informacija i tehničko izražavanje,0,0,enrolled-only (locked for this account),,yes,https://www.fer.unizg.hr/predmet/piti
+pkap,Poslovni i komercijalni aspekti projekata,0,0,enrolled-only (locked for this account),,yes,https://www.fer.unizg.hr/predmet/pkap
+purs_d,Projektiranje ugradbenih računalnih sustava,0,0,enrolled-only (locked for this account),,yes,https://www.fer.unizg.hr/predmet/purs_d
+pzcpp,Procesi životnog ciklusa programskog proizvoda,0,0,enrolled-only (locked for this account),,yes,https://www.fer.unizg.hr/predmet/pzcpp
+radsus,Radarski sustavi,0,0,enrolled-only (locked for this account),,yes,https://www.fer.unizg.hr/predmet/radsus
+rasuzo,Raspoznavanje uzoraka,0,0,enrolled-only (locked for this account),,yes,https://www.fer.unizg.hr/predmet/rasuzo
+rkpp,Razvoj komunikacijske programske podr&scaron;ke,0,0,enrolled-only (locked for this account),,yes,https://www.fer.unizg.hr/predmet/rkpp
+sbp,Sustavi baza podataka,0,0,enrolled-only (locked for this account),,yes,https://www.fer.unizg.hr/predmet/sbp
+szsgvupdi,Seminar za stjecanje generičkih vje&scaron;tina - Upravljanje projektima i doktorsko istraživanje,0,0,enrolled-only (locked for this account),,yes,https://www.fer.unizg.hr/predmet/szsgvupdi
+udkp,Upravljanje dionicima i komunikacijom projekta,0,0,enrolled-only (locked for this account),,yes,https://www.fer.unizg.hr/predmet/udkp
+uprpro,Upravljanje projektima,0,0,enrolled-only (locked for this account),,yes,https://www.fer.unizg.hr/predmet/uprpro
+urp_b,Upravljanje rizicima projekta,0,0,enrolled-only (locked for this account),,yes,https://www.fer.unizg.hr/predmet/urp_b
+urs_b,Ugradbeni računalni sustavi,0,0,enrolled-only (locked for this account),,yes,https://www.fer.unizg.hr/predmet/urs_b
+uup_a,Uvod u programiranje,0,0,enrolled-only (locked for this account),,yes,https://www.fer.unizg.hr/predmet/uup_a
